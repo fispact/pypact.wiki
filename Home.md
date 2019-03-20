@@ -5,4 +5,4 @@ Pypact started as a simple project to help us test the correctness of FISPACT-II
 It is a pure python package (python3 only), with the aim to be easily adopted by users and developers. Whilst some parts are still in development, and with new improvements and extra functionality being added on a regular basis, it has been tested both internally and externally, to provide confidence to users. 
 
 
-
+[Output parser](https://github.com/fispact/pypact/wiki/FISPACT-II-output-parser)
