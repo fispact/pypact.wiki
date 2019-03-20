@@ -1,0 +1,2 @@
+## FISPACT-II output parser
+As stated the primary purpose of pypact is to parse the .out file giving the user direct access to the simulation data. The philosophy of pypact is to be able to serialize and deserialize all this data to JSON directly. With JSON being human readable, lightweight, hugely popular, and very well supported it serves as an upgrade to the standard .out file.
